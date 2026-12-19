@@ -281,6 +281,153 @@ window.MOD_REVIEWS = [
       "Do each weekly assignment yourself first, then use AI to check your work. Only the best 8 of 10 count."
     ],
     "updated": "2026-12-19"
+  },
+  {
+    "code": "GEC1044",
+    "title": "Chinese Medicine: Theory and Practice",
+    "taken": "AY2026/27 Sem 1",
+    "mcs": 4,
+    "verdict": "A good non-examinable mod. Light effort, and the field work turned out to be fun.",
+    "review": [
+      "Final grade is not out yet, so this is based on my marks so far. It was not a mod I particularly cared about, but I was lucky to have good groupmates who carried the report writing, while I handled the interview portion for the group.",
+      "The interview was with a TCM shop near my home. While chatting with the shop owners, I found out they remembered me, because my late grandfather always bought bird nest fern from them. That was a nice surprise.",
+      "For the individual report, I tied it to my daily schedule as an athlete and how tired I often feel, and made a video as well, edited with the help of Claude. Connecting it to my own life made it very fun to do.",
+      "The forum discussion was a piece of cake. I think it is mostly there to be part of the grading system."
+    ],
+    "ratings": {
+      "workload": 2,
+      "difficulty": 1,
+      "worth": 3
+    },
+    "components": [
+      {
+        "name": "CA1: Tutorial participation",
+        "score": "Not known",
+        "note": "20%."
+      },
+      {
+        "name": "CA2: Online forum",
+        "score": "Not known",
+        "note": "20%. A piece of cake."
+      },
+      {
+        "name": "CA3: Group field work",
+        "score": "A",
+        "note": "30%. My part was the interview with a TCM shop."
+      },
+      {
+        "name": "CA4: Final project (individual)",
+        "score": "Not known",
+        "note": "30%. A report and a video."
+      }
+    ],
+    "tips": [
+      "Pick groupmates you work well with and split the work by strengths. I took the interview.",
+      "Choose a field work location you can get to easily, ideally somewhere you already know.",
+      "For the individual report, connect it to your own life. It makes it easier and more fun.",
+      "Do not stress about the online forum."
+    ],
+    "updated": "2026-12-19"
+  },
+  {
+    "code": "PF1101A",
+    "title": "Fundamentals of Project Management",
+    "taken": "AY2026/27 Sem 1",
+    "mcs": 4,
+    "verdict": "A lot of content, but you don't need to follow all of it. The group report is really about being resourceful.",
+    "review": [
+      "Final grade is not out yet, so this is based on my marks so far. The content was a lot, but it is not necessary to be in tune with all of it.",
+      "What my group and I did was, while other groups were presenting, I would already work on how to divide next week's presentation into parts for my groupmates to follow.",
+      "For the individual reflections, I put in my personal experience at SIA Engineering as well. For the group final report, it is good to take inspiration from past reports by seniors. The project is very much about resourcefulness and being able to find information to choose and improve your project.",
+      "I found it interesting to see the behind the scenes of projects, the scopes and the bottlenecks that can come up."
+    ],
+    "ratings": {
+      "workload": 2,
+      "difficulty": 2,
+      "worth": 4
+    },
+    "components": [
+      {
+        "name": "Quizzes",
+        "score": "Full marks",
+        "note": "5%."
+      },
+      {
+        "name": "Tutorials",
+        "score": "Full marks",
+        "note": "10%."
+      },
+      {
+        "name": "Discussions",
+        "score": "Full marks",
+        "note": "10%."
+      },
+      {
+        "name": "Individual reflections essay",
+        "score": "Not known",
+        "note": "25%. I brought in my own experience at SIA Engineering."
+      },
+      {
+        "name": "Group report on project plans",
+        "score": "Not known",
+        "note": "50%."
+      }
+    ],
+    "tips": [
+      "You don't need to be in tune with all the content. Focus on what the assessments need.",
+      "While other groups present, plan how to split next week's presentation among your groupmates.",
+      "Take inspiration from past reports by seniors for the group final report.",
+      "Bring your own experience into the individual reflections."
+    ],
+    "updated": "2026-12-19"
+  },
+  {
+    "code": "IS2101",
+    "title": "Communicating for Professional Impact",
+    "taken": "AY2026/27 Sem 1",
+    "mcs": 4,
+    "verdict": "A mod about professionalism. The early start is the hard part, and it felt like a sneak peek into corporate life.",
+    "review": [
+      "Final grade is not out yet, so this is based on my marks so far. This mod is very much about professionalism. My group missed the mark on the first report. I thought we would do well, but there was not much clear direction or rules, and we could have consulted our instructor more on what was expected.",
+      "Assignment 2, the presentation pitch, was fun. Unlike JC project work, I tried to wing the presentation a bit more. Eye contact and hand gestures mattered, and I took many of the points our instructor raised during the rehearsal and reworked the pitch.",
+      "For assignment 3, the project debrief, I tried not to say bad things and instead reframed feedback to be encouraging, with how the person could work on it from there. Posture and receptiveness matter when you receive feedback from teammates. We finished much earlier than expected. Our instructor commented that it could have been a more random feedback session, whereas we only gave feedback to the person on our left.",
+      "The schedule was the tough part: every Tuesday 9am to 12pm, starting from week 2. Still, it felt like a sneak peek into corporate life, and you can see people competing for class participation points. I think I brought good energy to the class, and my scores for assignments 2 and 3 reflect that."
+    ],
+    "ratings": {
+      "workload": 2,
+      "difficulty": 2,
+      "worth": 3
+    },
+    "components": [
+      {
+        "name": "Assignment 1: Proposal",
+        "score": "68.3%",
+        "note": "25%. My group missed the mark here."
+      },
+      {
+        "name": "Assignment 2: Presentation pitch",
+        "score": "80%",
+        "note": "30%."
+      },
+      {
+        "name": "Assignment 3: Project debrief",
+        "score": "83.3%",
+        "note": "25%."
+      },
+      {
+        "name": "Professional impact",
+        "score": "Not known",
+        "note": "20%."
+      }
+    ],
+    "tips": [
+      "The first report has few clear rules, so ask your instructor early what is expected.",
+      "Use the rehearsal feedback. Take the points raised and rework your pitch.",
+      "For presentations, eye contact and hand gestures matter more than you think.",
+      "When giving feedback, be encouraging and say how the person can build on it. When receiving it, stay receptive.",
+      "Class participation counts, so contribute real points instead of forcing questions."
+    ],
+    "updated": "2026-12-19"
   }
 ];
 
