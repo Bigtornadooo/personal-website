@@ -197,6 +197,62 @@ window.MOD_REVIEWS = [
       "It's two 1 hr Examplify papers out of 40 marks, recorded lectures and no tutorials, so it frees up your timetable."
     ],
     "updated": "2026-10-18"
+  },
+  {
+    "code": "CS2040",
+    "title": "Data Structures and Algorithms",
+    "taken": "AY2026/27 Sem 1",
+    "mcs": 4,
+    "verdict": "Quite straightforward and the effort you put in shows, but it can also feel like an IQ test.",
+    "review": [
+      "Final grade is not out yet, so this is based on my marks so far. The module is quite straightforward, and the effort you put in is likely proportional to the final outcome. At the same time it is also an IQ test, and some questions can leave you staring at a wall.",
+      "Some people go extra and bring in all sorts of LeetCode questions. A few said it worked, but to me that is a huge gamble. Most of what is said in NUS mods is already self explanatory, so I just followed what was taught and tried my best to catch up each week, and that was fine.",
+      "Workload felt like 7/10 with AI, since some of the submittable work can be done very fast. If you want to do it all diligently without AI, it can reach 9 or 10."
+    ],
+    "ratings": { "workload": 4, "difficulty": 4, "worth": 4 },
+    "components": [
+      { "name": "Tutorial and lab attendance, participation", "score": "Full marks", "note": "5% in total, free marks if you show up." },
+      { "name": "In-lab assignments", "score": "Full marks", "note": "10%." },
+      { "name": "Take-home assignments", "score": "Full marks", "note": "4%." },
+      { "name": "Written assessment", "score": "38 / 40", "note": "8%. Median 28, if I remember right." },
+      { "name": "Visualgo quizzes", "score": "10 / 10 and 8 / 10", "note": "4% each." },
+      { "name": "Midterm", "score": "56 / 90", "note": "25%. Upper quartile 57, median 49, lower quartile 41, if I remember right." },
+      { "name": "Finals", "score": "71.5 / 100", "note": "40%. Upper quartile 72, median 61.5, lower quartile 50.8, if I remember right." }
+    ],
+    "tips": [
+      "Spend more time on the MCQ section, it can be tricky. Read each question carefully.",
+      "Follow what is taught and try your best to catch up every week. That is good enough.",
+      "Do not count on LeetCode as a shortcut. Some people swear by it, but it is a gamble.",
+      "Lock in the attendance, lab and assignment marks. That is about 19% before any exam."
+    ],
+    "updated": "2026-12-19"
+  },
+  {
+    "code": "ST2334",
+    "title": "Probability and Statistics",
+    "taken": "AY2026/27 Sem 1",
+    "mcs": 4,
+    "verdict": "A tough ride this sem, especially weeks 1 to 6, but it made me appreciate statistics more.",
+    "review": [
+      "Final grade is not out yet, so this is based on my marks so far. As a BZA student, it seems like every sem we take the wrong mod at the wrong time. People from last sem reported this one to be easy, just JC knowledge, but this sem was a different story, especially the first half. The week 1 to 6 content was really hard to follow, and I found the explanations difficult to understand.",
+      "The format was a roughly 30 minute lecture video each week explaining the concepts, while the live lectures tackled application questions using those concepts. The questions could be complex, with multiple concepts roped in, and the slides were often indirect. It took more brainpower to work out what the question was even testing than to actually solve it.",
+      "That said, the rigour made me appreciate statistics even more, for example how trusting the long run process works. The later half of the semester was okay. Still difficult, but doable.",
+      "Workload felt like 7/10 with AI. If you want to do the quiz questions properly without AI, it can reach 9 or 10 if you want to be diligent."
+    ],
+    "ratings": { "workload": 4, "difficulty": 4, "worth": 4 },
+    "components": [
+      { "name": "Tutorial attendance", "score": "Full marks", "note": "5%." },
+      { "name": "Online quizzes", "score": "177 / 200", "note": "10%. Best score per quiz counts, capped at 200 marks." },
+      { "name": "Midterm", "score": "20 / 24", "note": "25%. Upper quartile 17, median 15, lower quartile 12, if I remember right." },
+      { "name": "Finals", "score": "Not known", "note": "60%. Out of 40 marks, 10 from the first half of the sem and 30 from the last half. It was a tough paper." }
+    ],
+    "tips": [
+      "Do not go in expecting it to be just JC knowledge. The application questions go well beyond that.",
+      "Watch the weekly lecture video before the live lecture, since the live session assumes you know the concepts.",
+      "The finals is 10 marks from the first half and 30 from the last half, so the second half carries more.",
+      "If you want to really learn it, do the quiz questions properly without AI, even though it takes much longer."
+    ],
+    "updated": "2026-12-19"
   }
 ];
 
