@@ -242,7 +242,7 @@ window.MOD_REVIEWS = [
     "ratings": { "workload": 4, "difficulty": 4, "worth": 4 },
     "components": [
       { "name": "Tutorial attendance", "score": "Full marks", "note": "5%." },
-      { "name": "Online quizzes", "score": "177 / 200", "note": "10%. Best score per quiz counts, capped at 200 marks." },
+      { "name": "Online quizzes", "score": "Full marks", "note": "10%. Best score per quiz counts, capped at 200 marks." },
       { "name": "Midterm", "score": "20 / 24", "note": "25%. Upper quartile 17, median 15, lower quartile 12, if I remember right." },
       { "name": "Finals", "score": "Not known", "note": "60%. Out of 40 marks, 10 from the first half of the sem and 30 from the last half. It was a tough paper." }
     ],
