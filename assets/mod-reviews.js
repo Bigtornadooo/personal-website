@@ -209,7 +209,7 @@ window.MOD_REVIEWS = [
       "Some people go extra and bring in all sorts of LeetCode questions. A few said it worked, but to me that is a huge gamble. Most of what is said in NUS mods is already self explanatory, so I just followed what was taught and tried my best to catch up each week, and that was fine.",
       "Workload felt like 7/10 with AI, since some of the submittable work can be done very fast. If you want to do it all diligently without AI, it can reach 9 or 10."
     ],
-    "ratings": { "workload": 4, "difficulty": 4, "worth": 4 },
+    "ratings": { "workload": 4, "difficulty": 4, "worth": 5 },
     "components": [
       { "name": "Tutorial and lab attendance, participation", "score": "Full marks", "note": "5% in total, free marks if you show up." },
       { "name": "In-lab assignments", "score": "Full marks", "note": "10%." },
@@ -239,7 +239,7 @@ window.MOD_REVIEWS = [
       "That said, the rigour made me appreciate statistics even more, for example how trusting the long run process works. The later half of the semester was okay. Still difficult, but doable.",
       "Workload felt like 7/10 with AI. If you want to do the quiz questions properly without AI, it can reach 9 or 10 if you want to be diligent."
     ],
-    "ratings": { "workload": 4, "difficulty": 4, "worth": 4 },
+    "ratings": { "workload": 4, "difficulty": 5, "worth": 5 },
     "components": [
       { "name": "Tutorial attendance", "score": "Full marks", "note": "5%." },
       { "name": "Online quizzes", "score": "Full marks", "note": "10%. Best score per quiz counts, capped at 200 marks." },
