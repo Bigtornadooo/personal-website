@@ -253,6 +253,34 @@ window.MOD_REVIEWS = [
       "If you want to really learn it, do the quiz questions properly without AI, even though it takes much longer."
     ],
     "updated": "2026-12-19"
+  },
+  {
+    "code": "BT2101",
+    "title": "Business and Big Data Analytics",
+    "taken": "AY2026/27 Sem 1",
+    "mcs": 4,
+    "verdict": "The same key ideas repeated weekly and made easy to follow, but the syllabus and finals are the unknowns.",
+    "review": [
+      "Final grade is not out yet, so this is based on my marks so far. This mod felt like the same thing repeated weekly: the key assumptions and principles. The content has been toned down and made super easy and straightforward to follow through the weeks.",
+      "The toughest part was navigating the syllabus and guessing how hard the finals would be, since there were not many practice papers and the syllabus kept changing. The finals felt difficult compared to the practice papers, but I think it was still okay.",
+      "The greatest challenge is that there is no midterm, so people push studying to the back. I think that is doable. For the weekly submissions, I tried to do every week myself first, then used AI to check my work.",
+      "I gave it a 3 for worth it because I don't really see how important omitted variable bias is in the real world. If we used OVB for everything, everything could be OVB, so where do you draw the line? I'm still not sure."
+    ],
+    "ratings": { "workload": 4, "difficulty": 4, "worth": 3 },
+    "components": [
+      { "name": "Final exam", "score": "Not known", "note": "40%. Difficult compared to the practice papers, but I think it was still okay." },
+      { "name": "Empirical Report 1", "score": "Full marks", "note": "12.5%." },
+      { "name": "Empirical Report 2", "score": "Full marks", "note": "12.5%." },
+      { "name": "Weekly assignments", "score": "Full marks so far", "note": "30%. Best 8 of 10 count." },
+      { "name": "Participation (surveys)", "score": "Full marks", "note": "5%." }
+    ],
+    "tips": [
+      "There is no midterm, so start studying early instead of leaving it all for the end.",
+      "Do not rely on the practice papers alone. The finals felt harder than they did.",
+      "Keep an eye on the syllabus, because it keeps changing.",
+      "Do each weekly assignment yourself first, then use AI to check your work. Only the best 8 of 10 count."
+    ],
+    "updated": "2026-12-19"
   }
 ];
 
