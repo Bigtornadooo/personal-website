@@ -40,6 +40,7 @@ window.MOD_REVIEWS = [
       "After reflecting post midterms, I realised that the strategy I used for A Levels (aka cram past year papers) was never going to work, because it can't be replicated for this course. The questions really test your understanding of Linear Algebra rather than the process to get to the answer. This course tests your instincts and the nuances of Linear Algebra, as I would like to describe it.",
       "Post midterms, I changed my working style: I learned to really understand each topic, and watched every attached YouTube video and more to get a feel of what each function does and its purpose. Towards the end of the course, if you really try, it will make sense, de trust!"
     ],
+    "ratings": { "workload": 4, "difficulty": 5 },
     "components": [
       {
         "name": "Midterm",
@@ -78,6 +79,7 @@ window.MOD_REVIEWS = [
       "Heading into the practical, I did my due diligence of understanding the solutions. But I was unlucky and careless on the first question, which was really easy and worth about 5 marks. The solution was just a basic Fibonacci, but I wrote a simple recursion that passed all the given test cases without accounting for other cases, like higher values of n. I got 2/5 for it, losing precious marks that could have bumped me to the upper quartile.",
       "Those failures from the practical and midterms lit a fire under me. I would not only do practice papers, but take equal time to do the corrections as well, using AI to validate and check my solutions and slowly break down each mistake I made."
     ],
+    "ratings": { "workload": 5, "difficulty": 4.5 },
     "components": [
       {
         "name": "Midterm",
@@ -115,6 +117,7 @@ window.MOD_REVIEWS = [
       "As an intro to BZA mod, looking back I do see its purpose, but the way they threw all that content at us was a bit crazy. And don't get me started on the midterm being in week 9 testing week 1 to 6 content, which led to a serious backlog of week 7 onwards.",
       "Overall I liked the content. A lot of it was very interesting, and taking Linear Algebra at the same time really opened my eyes to the world of machine learning: how so many vector variables can use regression to create a best fit line, PCA, and so on. I know a lot of people struggle in this mod, but if you stay interested in the content and actually go and source YouTube videos to understand how the different mechanisms work, I think you'll be fine."
     ],
+    "ratings": { "difficulty": 4.5 },
     "components": [
       {
         "name": "Midterm",
@@ -148,6 +151,7 @@ window.MOD_REVIEWS = [
     "review": [
       "Lowkey forgot what I got for most of my grades, but this was a terrible mod all around. Really bad mod, the epitome of formal education where you need to clear prerequisites just to get a degree. Got lucky to get an A- I guess."
     ],
+    "ratings": { "workload": 1.5, "difficulty": 1 },
     "components": [
       {
         "name": "Midterm",
@@ -174,6 +178,7 @@ window.MOD_REVIEWS = [
       "Luckily my finals were slightly above median, which helped me recover to a B+. Be prepared that the practices will not tally with the actual paper. The grading distribution is also a bit weird: my friend who got 9 and 12 got a B, and my friend who got 12 and 16 got an A-.",
       "The whole course is basically out of 40 marks, split into two 1 hr Examplify papers, sprinkled with a few assignments here and there, and recorded lectures with no tutorials. Great for freeing up your timetable."
     ],
+    "ratings": { "workload": 1.5, "difficulty": 2.5 },
     "components": [
       {
         "name": "Midterm",

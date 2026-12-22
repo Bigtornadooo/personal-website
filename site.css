@@ -449,6 +449,7 @@ main { display: block; }
 .pips { display: inline-flex; gap: 3px; }
 .pips i { width: 14px; height: 6px; border-radius: 2px; background: var(--hairline); }
 .pips i.on { background: var(--sc-accent); }
+.pips i.half { background: linear-gradient(90deg, var(--sc-accent) 50%, var(--hairline) 50%); }
 
 /* plus that turns into a minus: answers the open / close action */
 .mod-toggle { position: relative; width: 14px; height: 14px; justify-self: end; }

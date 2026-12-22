@@ -37,7 +37,7 @@
     var v = Math.max(0, Math.min(5, Math.round(Number(value) || 0)));
     var box = el("span", "pips");
     box.setAttribute("aria-hidden", "true");
-    for (var i = 1; i <= 5; i++) box.appendChild(el("i", i <= v ? "on" : ""));
+    for (var i = 1; i <= 5; i++) box.appendChild(el("i", i <= v ? "on" : (v > i - 1 ? "half" : "")));
     return box;
   }
 
