@@ -146,7 +146,7 @@
 
 .why-stage { position: relative; height: clamp(16rem, 34vw, 22rem); display: flex; justify-content: center; align-items: flex-end; }
 .why-ground { position: absolute; left: 10%; right: 10%; bottom: 0; height: 14px; background: #77C44C; border: 1.5px solid var(--fp-ink); box-shadow: 0 6px 0 0 #6B4A2B; }
-.why-char { position: relative; z-index: 1; height: 82%; width: auto; margin-bottom: 14px; transform-origin: 50% 100%; transform: translateY(40%) scale(0.2); opacity: 0; }
+.why-char { position: relative; z-index: 1; height: 94%; width: auto; margin-bottom: 14px; transform-origin: 50% 100%; transform: translateY(40%) scale(0.2); opacity: 0; }
 .why-bubble {
   position: absolute; z-index: 2; top: 0; right: 4%; padding: 0.55rem 0.85rem; background: #fff; border: 2px solid var(--fp-ink);
   font-family: var(--sc-font-display); font-weight: 700; font-size: 1rem; box-shadow: 4px 4px 0 0 var(--fp-blue);
@@ -171,7 +171,7 @@
 }
 
 /* the same character hopping across the project cards (positioned by projects.js) */
-.pr-hopper { position: absolute; left: 0; top: 0; z-index: 6; height: 92px; width: auto; pointer-events: none;
+.pr-hopper { position: absolute; left: 0; top: 0; z-index: 6; height: 120px; width: auto; pointer-events: none;
   transform-origin: 50% 100%; opacity: 0; will-change: transform, opacity; }
 .pr--free .pr-hopper { display: none; }
 
