@@ -203,9 +203,10 @@ window.MOD_REVIEWS = [
     "title": "Data Structures and Algorithms",
     "taken": "AY2026/27 Sem 1",
     "mcs": 4,
+    "grade": "A-",
     "verdict": "Quite straightforward and the effort you put in shows, but it can also feel like an IQ test.",
     "review": [
-      "Final grade is not out yet, so this is based on my marks so far. The module is quite straightforward, and the effort you put in is likely proportional to the final outcome. At the same time it is also an IQ test, and some questions can leave you staring at a wall.",
+      "The module is quite straightforward, and the effort you put in is likely proportional to the final outcome. At the same time it is also an IQ test, and some questions can leave you staring at a wall.",
       "Some people go extra and bring in all sorts of LeetCode questions. A few said it worked, but to me that is a huge gamble. Most of what is said in NUS mods is already self explanatory, so I just followed what was taught and tried my best to catch up each week, and that was fine.",
       "Workload felt like 7/10 with AI, since some of the submittable work can be done very fast. If you want to do it all diligently without AI, it can reach 9 or 10."
     ],
@@ -225,16 +226,17 @@ window.MOD_REVIEWS = [
       "Do not count on LeetCode as a shortcut. Some people swear by it, but it is a gamble.",
       "Lock in the attendance, lab and assignment marks. That is about 19% before any exam."
     ],
-    "updated": "2026-12-19"
+    "updated": "2026-12-22"
   },
   {
     "code": "ST2334",
     "title": "Probability and Statistics",
     "taken": "AY2026/27 Sem 1",
     "mcs": 4,
+    "grade": "A",
     "verdict": "A tough ride this sem, especially weeks 1 to 6, but it made me appreciate statistics more.",
     "review": [
-      "Final grade is not out yet, so this is based on my marks so far. As a BZA student, it seems like every sem we take the wrong mod at the wrong time. People from last sem reported this one to be easy, just JC knowledge, but this sem was a different story, especially the first half. The week 1 to 6 content was really hard to follow, and I found the explanations difficult to understand.",
+      "As a BZA student, it seems like every sem we take the wrong mod at the wrong time. People from last sem reported this one to be easy, just JC knowledge, but this sem was a different story, especially the first half. The week 1 to 6 content was really hard to follow, and I found the explanations difficult to understand.",
       "The format was a roughly 30 minute lecture video each week explaining the concepts, while the live lectures tackled application questions using those concepts. The questions could be complex, with multiple concepts roped in, and the slides were often indirect. It took more brainpower to work out what the question was even testing than to actually solve it.",
       "That said, the rigour made me appreciate statistics even more, for example how trusting the long run process works. The later half of the semester was okay. Still difficult, but doable.",
       "Workload felt like 7/10 with AI. If you want to do the quiz questions properly without AI, it can reach 9 or 10 if you want to be diligent."
@@ -252,16 +254,17 @@ window.MOD_REVIEWS = [
       "The finals is 10 marks from the first half and 30 from the last half, so the second half carries more.",
       "If you want to really learn it, do the quiz questions properly without AI, even though it takes much longer."
     ],
-    "updated": "2026-12-19"
+    "updated": "2026-12-22"
   },
   {
     "code": "BT2101",
-    "title": "Business and Big Data Analytics",
+    "title": "Econometrics Modelling for Business Analytics",
     "taken": "AY2026/27 Sem 1",
     "mcs": 4,
+    "grade": "A-",
     "verdict": "The same key ideas repeated weekly and made easy to follow, but the syllabus and finals are the unknowns.",
     "review": [
-      "Final grade is not out yet, so this is based on my marks so far. This mod felt like the same thing repeated weekly: the key assumptions and principles. The content has been toned down and made super easy and straightforward to follow through the weeks.",
+      "This mod felt like the same thing repeated weekly: the key assumptions and principles. The content has been toned down and made super easy and straightforward to follow through the weeks.",
       "The toughest part was navigating the syllabus and guessing how hard the finals would be, since there were not many practice papers and the syllabus kept changing. The finals felt difficult compared to the practice papers, but I think it was still okay.",
       "The greatest challenge is that there is no midterm, so people push studying to the back. I think that is doable. For the weekly submissions, I tried to do every week myself first, then used AI to check my work.",
       "I gave it a 3 for worth it because I don't really see how important omitted variable bias is in the real world. If we used OVB for everything, everything could be OVB, so where do you draw the line? I'm still not sure."
@@ -271,7 +274,7 @@ window.MOD_REVIEWS = [
       { "name": "Final exam", "score": "Not known", "note": "40%. Difficult compared to the practice papers, but I think it was still okay." },
       { "name": "Empirical Report 1", "score": "Full marks", "note": "12.5%." },
       { "name": "Empirical Report 2", "score": "Full marks", "note": "12.5%." },
-      { "name": "Weekly assignments", "score": "Full marks so far", "note": "30%. Best 8 of 10 count." },
+      { "name": "Weekly assignments", "score": "Full marks", "note": "30%. Best 8 of 10 count." },
       { "name": "Participation (surveys)", "score": "Full marks", "note": "5%." }
     ],
     "tips": [
@@ -280,16 +283,17 @@ window.MOD_REVIEWS = [
       "Keep an eye on the syllabus, because it keeps changing.",
       "Do each weekly assignment yourself first, then use AI to check your work. Only the best 8 of 10 count."
     ],
-    "updated": "2026-12-19"
+    "updated": "2026-12-22"
   },
   {
     "code": "GEC1044",
     "title": "Chinese Medicine: Theory and Practice",
     "taken": "AY2026/27 Sem 1",
     "mcs": 4,
+    "grade": "A+",
     "verdict": "A good non-examinable mod. Light effort, and the field work turned out to be fun.",
     "review": [
-      "Final grade is not out yet, so this is based on my marks so far. It was not a mod I particularly cared about, but I was lucky to have good groupmates who carried the report writing, while I handled the interview portion for the group.",
+      "It was not a mod I particularly cared about, but I was lucky to have good groupmates who carried the report writing, while I handled the interview portion for the group.",
       "The interview was with a TCM shop near my home. While chatting with the shop owners, I found out they remembered me, because my late grandfather always bought bird nest fern from them. That was a nice surprise.",
       "For the individual report, I tied it to my daily schedule as an athlete and how tired I often feel, and made a video as well, edited with the help of Claude. Connecting it to my own life made it very fun to do.",
       "The forum discussion was a piece of cake. I think it is mostly there to be part of the grading system."
@@ -327,16 +331,17 @@ window.MOD_REVIEWS = [
       "For the individual report, connect it to your own life. It makes it easier and more fun.",
       "Do not stress about the online forum."
     ],
-    "updated": "2026-12-19"
+    "updated": "2026-12-22"
   },
   {
     "code": "PF1101A",
-    "title": "Fundamentals of Project Management",
+    "title": "Project Management and Finance",
     "taken": "AY2026/27 Sem 1",
     "mcs": 4,
+    "grade": "A+",
     "verdict": "A lot of content, but you don't need to follow all of it. The group report is really about being resourceful.",
     "review": [
-      "Final grade is not out yet, so this is based on my marks so far. The content was a lot, but it is not necessary to be in tune with all of it.",
+      "The content was a lot, but it is not necessary to be in tune with all of it.",
       "What my group and I did was, while other groups were presenting, I would already work on how to divide next week's presentation into parts for my groupmates to follow.",
       "For the individual reflections, I put in my personal experience at SIA Engineering as well. For the group final report, it is good to take inspiration from past reports by seniors. The project is very much about resourcefulness and being able to find information to choose and improve your project.",
       "I found it interesting to see the behind the scenes of projects, the scopes and the bottlenecks that can come up."
@@ -379,16 +384,17 @@ window.MOD_REVIEWS = [
       "Take inspiration from past reports by seniors for the group final report.",
       "Bring your own experience into the individual reflections."
     ],
-    "updated": "2026-12-19"
+    "updated": "2026-12-22"
   },
   {
     "code": "IS2101",
-    "title": "Communicating for Professional Impact",
+    "title": "Business and Technical Communication",
     "taken": "AY2026/27 Sem 1",
     "mcs": 4,
+    "grade": "A",
     "verdict": "A mod about professionalism. The early start is the hard part, and it felt like a sneak peek into corporate life.",
     "review": [
-      "Final grade is not out yet, so this is based on my marks so far. This mod is very much about professionalism. My group missed the mark on the first report. I thought we would do well, but there was not much clear direction or rules, and we could have consulted our instructor more on what was expected.",
+      "This mod is very much about professionalism. My group missed the mark on the first report. I thought we would do well, but there was not much clear direction or rules, and we could have consulted our instructor more on what was expected.",
       "Assignment 2, the presentation pitch, was fun. Unlike JC project work, I tried to wing the presentation a bit more. Eye contact and hand gestures mattered, and I took many of the points our instructor raised during the rehearsal and reworked the pitch.",
       "For assignment 3, the project debrief, I tried not to say bad things and instead reframed feedback to be encouraging, with how the person could work on it from there. Posture and receptiveness matter when you receive feedback from teammates. We finished much earlier than expected. Our instructor commented that it could have been a more random feedback session, whereas we only gave feedback to the person on our left.",
       "The schedule was the tough part: every Tuesday 9am to 12pm, starting from week 2. Still, it felt like a sneak peek into corporate life, and you can see people competing for class participation points. I think I brought good energy to the class, and my scores for assignments 2 and 3 reflect that."
@@ -427,7 +433,7 @@ window.MOD_REVIEWS = [
       "When giving feedback, be encouraging and say how the person can build on it. When receiving it, stay receptive.",
       "Class participation counts, so contribute real points instead of forcing questions."
     ],
-    "updated": "2026-12-19"
+    "updated": "2026-12-22"
   }
 ];
 
