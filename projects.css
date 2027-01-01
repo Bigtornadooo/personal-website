@@ -141,7 +141,7 @@
 .why-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; }
 .why-copy h2 { margin: 0 0 1.25rem; }
 .why-copy p { margin: 0 0 0.9rem; max-width: 46ch; font-family: var(--sc-font-text); font-size: clamp(1.05rem, 1rem + 0.3vw, 1.25rem); line-height: 1.6; color: var(--fp-grey); }
-.why-copy p b { color: var(--fp-ink); font-weight: 600; }
+.why-copy p b { color: var(--fp-blue); font-weight: 600; }
 .why-copy .why-joke { margin-top: 1.4rem; font-family: var(--sc-font-display); font-weight: 700; color: var(--fp-blue); }
 
 .why-stage { position: relative; height: clamp(16rem, 34vw, 22rem); display: flex; justify-content: center; align-items: flex-end; }
