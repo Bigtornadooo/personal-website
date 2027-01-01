@@ -91,10 +91,10 @@ main { margin-left: 0 !important; }
 .fp-scroll:hover .fp-scroll-core { background: var(--fp-blue); color: #fff; }
 @keyframes fp-spin { to { transform: rotate(360deg); } }
 
-/* the framed portrait, zigzag and brush strokes */
+/* the framed portrait, zigzag and brush strokes; the frame has the photo's own shape, so nothing is cropped */
 .fp-art { position: relative; justify-self: end; width: min(100%, 31rem); }
-.fp-photo { position: relative; z-index: 2; margin: 0; aspect-ratio: 4 / 5; box-shadow: 14px 14px 0 0 var(--fp-ink); background: #E9ECEF; }
-.fp-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; display: block; }
+.fp-photo { position: relative; z-index: 2; margin: 0; aspect-ratio: 2240 / 2576; box-shadow: 14px 14px 0 0 var(--fp-ink); background: #E9ECEF; }
+.fp-photo img { width: 100%; height: 100%; display: block; }
 .fp-zigzag { position: absolute; z-index: 3; left: -5.5rem; top: 3.5rem; width: 7rem; }
 .fp-stroke { position: absolute; z-index: 1; background: var(--fp-blue); border-radius: 999px; transform-origin: center; }
 /* rotated about their left end, so each rises to the right behind the photo and runs off the page */
