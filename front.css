@@ -25,7 +25,7 @@ main { margin-left: 0 !important; }
 /* just the tornado, no circle */
 .fp-logo { width: 3rem; height: 3rem; display: grid; place-items: center; font-size: 2.4rem; line-height: 1; }
 .fp-links { display: flex; gap: clamp(1rem, 3vw, 3rem); list-style: none; margin: 0; padding: 0; }
-.fp-links a { font-family: var(--sc-font-display); font-weight: 500; font-size: 1.1rem; color: #2B2F36; text-decoration: none; position: relative; padding: 0.25rem 0; }
+.fp-links a { font-family: var(--sc-font-display); font-weight: 500; font-size: 1.1rem; color: var(--fp-ink); text-decoration: none; position: relative; padding: 0.25rem 0; }
 .fp-links a:hover { color: var(--fp-blue); }
 .fp-links a[aria-current="page"] { color: var(--fp-ink); font-weight: 600; }
 .fp-links a[aria-current="page"]::before { content: ""; position: absolute; left: -1rem; top: 50%; width: 7px; height: 7px; margin-top: -3.5px; border-radius: 50%; background: var(--fp-blue); }
@@ -52,7 +52,7 @@ main { margin-left: 0 !important; }
 /* two lines, like the reference: each phrase stays on its own line on wide screens */
 @media (min-width: 761px) { .fp-title span { display: block; white-space: nowrap; } }
 .fp-lede { margin: 1.4rem 0 0; max-width: 44ch; font-family: var(--sc-font-text); font-size: clamp(1.05rem, 1rem + 0.3vw, 1.25rem);
-  line-height: 1.6; color: #6A6F78; }
+  line-height: 1.6; color: var(--fp-ink); }
 
 .fp-ctas { display: flex; align-items: center; gap: 2.25rem; margin-top: 2.1rem; flex-wrap: wrap; }
 .fp-btn { position: relative; display: inline-flex; align-items: center; gap: 0.6rem; padding: 1rem 1.5rem;
@@ -151,7 +151,7 @@ main { margin-left: 0 !important; }
    Karla grey body copy, no typewriter labels, square boxes with black outlines
    and hard offset shadows (black for pictures, blue for cards), pill tags.
    ========================================================================== */
-:root { --sc-font-mono: var(--sc-font-display); --fp-grey: #6A6F78; --fp-line: #E3E6EA; }
+:root { --sc-font-mono: var(--sc-font-display); --fp-grey: var(--fp-ink); --fp-line: #E3E6EA; }
 
 /* headings */
 .sc-display, .chapter-head h2, .colophon h2, .rail-lead h3 {
