@@ -41,6 +41,8 @@ main { margin-left: 0 !important; }
 /* the greeting sits in a "selected" frame with four handles */
 .fp-hello { position: relative; display: inline-block; margin: 0 0 1.5rem; padding: 0.6rem 1.1rem;
   border: 1.5px solid var(--fp-ink); font-family: var(--sc-font-display); font-weight: 600; font-size: 1.15rem; }
+/* keep the line in one piece on phones */
+@media (max-width: 480px) { .fp-hello { font-size: 4.1vw; white-space: nowrap; } }
 .fp-hello i { position: absolute; width: 10px; height: 10px; background: var(--fp-blue); border: 1.5px solid var(--fp-ink); }
 .fp-hello i:nth-of-type(1) { left: -6px; top: -6px; }
 .fp-hello i:nth-of-type(2) { right: -6px; top: -6px; }
@@ -49,8 +51,9 @@ main { margin-left: 0 !important; }
 
 .fp-title { margin: 0; font-family: var(--sc-font-display); font-weight: 700; color: var(--fp-ink);
   font-size: clamp(2.5rem, 1rem + 3.6vw, 4.7rem); line-height: 1.15; letter-spacing: -0.02em; }
-/* two lines, like the reference: each phrase stays on its own line on wide screens */
-@media (min-width: 761px) { .fp-title span { display: block; white-space: nowrap; } }
+/* two lines at every width: name, then handle */
+.fp-title > span { display: block; white-space: nowrap; }
+.fp-handle { color: var(--fp-blue); }
 .fp-lede { margin: 1.4rem 0 0; max-width: 44ch; font-family: var(--sc-font-text); font-size: clamp(1.05rem, 1rem + 0.3vw, 1.25rem);
   line-height: 1.6; color: var(--fp-ink); }
 
